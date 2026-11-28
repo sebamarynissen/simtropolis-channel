@@ -1,14 +1,14 @@
 ---
 assetId: aspct-scvk
-version: "0.7.2"
-lastModified: "2026-11-22T11:34:18Z"
+version: "0.8.0"
+lastModified: "2026-11-28T16:54:34Z"
 nonPersistentUrl: "https://community.simtropolis.com/files/file/37697-scvk-dll/?do=download"
-url: "https://github.com/aspctt/scvk/releases/download/0.7.2/scvk-0.7.2.zip"
+url: "https://github.com/aspctt/scvk/releases/download/0.8.0/scvk-0.8.0.zip"
 
 ---
 group: "aspct"
 name: "scvk"
-version: "0.7.2"
+version: "0.8.0"
 subfolder: "150-mods"
 dependencies:
   - "config:sc4-edition-windows-digital"
@@ -17,9 +17,9 @@ assets:
 - assetId: "aspct-scvk"
   withChecksum:
   - include: "/scvk.dll"
-    sha256: 2EDCECC94588FBBCDE19ABA5A36843B5B5BC2ADF84859AAB8F1C50BDB200DD91
+    sha256: BF9881D639656D03EFCDC9C80E139E3AA0EA9FE53C7F6770CB20D746EF843CA4
   - include: "/scvk.ini"
-    sha256: 2D7A80E1B6E504D7858AC4982FC039FA7F6DCF7A1219FDB6E9C137A790691DD2
+    sha256: B617FECAFFBB093E7299819F1DBCDB6FE4B66FE3F4F5D40F6E1D9C1A5047426D
     isIni: true
 
 info:
