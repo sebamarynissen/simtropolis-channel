@@ -1,0 +1,57 @@
+---
+assetId: aspct-sc4-options-api
+version: "0.1.1"
+lastModified: "2026-11-28T17:17:13Z"
+nonPersistentUrl: "https://community.simtropolis.com/files/file/37751-sc4-options-api-dll/?do=download"
+url: "https://github.com/aspctt/sc4-options-api/releases/download/0.1.1/sc4-options-api-0.1.1.zip"
+
+---
+group: "aspct"
+name: "sc4-options-api"
+version: "0.1.1"
+subfolder: "150-mods"
+dependencies:
+  - "config:sc4-edition-windows-digital"
+
+assets:
+- assetId: "aspct-sc4-options-api"
+  withChecksum:
+  - include: "/SC4OptionsAPI.dll"
+    sha256: BA80B5EF18410F8B802D9B7A2930008A02A9B94632E270D9079A2F0E5F2B0C5E
+  - include: "/SC4OptionsAPI.ini"
+    sha256: D35638AFC81E2B66C2DCDDFEE0E517A647C4CBFB9EAF0CE1475773141D94F3CE
+    isIni: true
+
+info:
+  summary: "Modern graphics, play and mod options for SimCity 4"
+  conflicts: "Only compatible with game version 1.1.641, the Windows digital edition. Does the same job as SC4 Graphics Options, which it leaves out while both are installed, so uninstall null-45:sc4-graphics-options. Its intro and pause settings are the -Intro:off and -gp launch options."
+  description: |-
+    SC4 Options API takes over SimCity 4's graphics options. The game picks its graphics settings from `Graphics Rules.sgr` and `Video Cards.sgr`, two files from 2003 that know no graphics card made since, and SC4 Options API builds those settings into the plugin and rebuilds the Graphic Options window, so the graphics change in the game without launch options or ini files. Next comes a Mod Options menu, where every DLL mod that supports it lists its settings to change in the game.
+
+    **What changes**
+
+    * The `.sgr` files are no longer read, and the first start picks High everywhere, borderless at your desktop's size.
+
+    * Sliders for every quality setting, with steps between Low, Medium and High, and every screen size your display offers.
+
+    * Fullscreen, Borderless or Windowed, with Borderless for every renderer, the game's own DirectX 7 and scd3d11 included.
+
+    * A renderer choice: Vulkan through scvk, DirectX 11 through scd3d11, Software, or Legacy Hardware, the game's own DirectX 7. With scvk 0.8.0 or newer, a new screen size or window mode takes effect at once.
+
+    * Launch options such as `-r`, `-f`, `-w` and `-d` only count for that launch, and with `-UserDir` your settings stay in that folder.
+
+    **Good to know**
+
+    * The plugin needs no settings. The optional `SC4OptionsAPI.ini` is installed as `SC4OptionsAPI_sc4pacnew.ini`, so rename it to `SC4OptionsAPI.ini` if you want to change the log level.
+
+    * If you played borderless with SC4 Graphics Options, you still will after uninstalling it.
+
+    * scd3d11 does not know the plugin yet. With it installed and another renderer chosen, it shows a dialog saying it could not start, though the chosen renderer draws.
+
+  author: "aspct"
+  websites:
+    - https://community.simtropolis.com/files/file/37751-sc4-options-api-dll/
+    - https://github.com/aspctt/sc4-options-api
+
+  images:
+    - https://i.ibb.co/8LMnntrH/SC4-Options-API-Banner.png
