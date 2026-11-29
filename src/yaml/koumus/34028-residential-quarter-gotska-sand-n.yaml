@@ -1,0 +1,46 @@
+# TODO - missing props 0xacfcddd5 (not found in any package; 1x in nds Gotska Sandon N corner L)
+group: koumus
+name: residential-quarter-gotska-sandon
+version: "1.0.1"
+subfolder: 200-residential
+info:
+  summary: Residential Quarter ''Gotska Sandön''
+  description: |-
+    a very recent development in line with more traditional forms.
+
+    divided into 7 lots, all except one ( North corner Right ) are growable only with the contemporary tileset checked in high density zone-road configurations as shown in the last picture.
+
+    stats are following:
+
+    2x1 south corner left    - R$$ 114
+
+    3x1 south mid               - R$$ 224
+
+    1x3 south corner right - R$$ 180
+
+    1x3 east mid                 - R$$ 228 diagonal, hold alt while zoning
+
+    1x1 north corner right - CS$$ 96 ploppable in the landmark menu
+
+    4x1 north corner left   - R$$ 184
+
+    2x2 west mid                - R$$ 92
+  author: koumus
+  website: https://community.simtropolis.com/files/file/34028-residential-quarter-gotska-sand%C3%B6n/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2021_01/south.jpg.d45ad86ee6749628a64744c42d3b117f.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_01/east.jpg.d62f6c7277fe4c04d5469f9c98285a3b.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_01/north.jpg.dc8e5169b06817fbecb0d80604ea7555.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_01/west.jpg.4c2085f630ffc594f18cb192104c8e02.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_01/entire.jpg.350ee8dd84bb087004b7e429aa814d3b.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_01/zones.jpg.5466688ca7cfd262b284b8a766352aca.jpg
+dependencies:
+  - koumus:residential-quarter-garphyttan
+assets:
+  - assetId: koumus-residential-quarter-gotska-sandon
+
+---
+assetId: koumus-residential-quarter-gotska-sandon
+version: "1.0.1"
+lastModified: "2021-01-12T16:35:26Z"
+url: https://community.simtropolis.com/files/file/34028-residential-quarter-gotska-sand%C3%B6n/?do=download
