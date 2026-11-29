@@ -1,7 +1,7 @@
 group: ulisse-wolf
 name: sc4-radio-station
 subfolder: 150-mods
-version: "1.0.0"
+version: "1.1.1"
 dependencies:
   - config:sc4-edition-windows-digital
 assets:
@@ -10,29 +10,33 @@ assets:
       - /SC4RadioStation.dat
     withChecksum:
       - include: /SC4RadioStation.dll
-        sha256: FE65D8A7DBD57B84C7BC576B8DDF87CC8C52AF79FE00D5F02927C100FFFC4C3E
+        sha256: 9D9CDB2B37D8557DD0A358085CA30B30D34C8CAEE47FFEC48988B7EBCF82EBCB
       - include: /SC4RadioStation.ini
-        sha256: 3293091613EB2DC061511C7F3C2013356E85435F42531DE03FC33995BC1C4FB0
+        sha256: 94F597979CE61314BC4185839FAAE132ABEA78F41E8F2620D16BF9866057B2CD
         isIni: true
 
 info:
-  summary: A DLL plugin that lets you choose the radio station and add your own stations from folders of MP3 files
+  summary: A DLL plugin that lets you choose the radio station and add your own stations from MP3 files or a single .sc4radio pack
   conflicts: Only compatible with game version 1.1.641, the Windows digital edition.
   description: |-
     SC4Radio-Station lets you choose the radio station in SimCity 4 and hear only its music. By default the game plays the Region station in the region view and the Mayor station in a city; with this plugin the station you pick keeps playing everywhere.
 
     **What it can do**
 
-    - Lock any station: the game's own Region and Mayor stations, or your own. The choice is remembered at the next start.
+    - Lock any station: the game's own Region and Mayor stations, or your own. The choice is remembered at the next start, and switching station starts the new music at once.
     - Custom stations without configuration: every folder of audio files (MP3, WAV, XA, M3U, PLS) in `Plugins\085-radio-stations` is a station, named after the folder.
+    - Station packs: a whole station (songs, DJ announcements, jingles, commercials and logo) in one `.sc4radio` file, played straight from the file. Packs can be made with the included `make_station_dat.py` or with SC4 Modding Suite.
+    - DJ announcements, jingles and commercials between songs, like the game's stations, with adjustable chances in the INI (the plugin also fixes the game's radio so that custom stations really play them).
+    - No pause between songs (`SongGap` in the INI).
     - Station logos from `logo.png` or any image in the station folder, or a logo with the station's initials.
     - Songs in album order: by ID3 track number, else by the number at the start of the file name, instead of the game's random shuffle.
     - A radio button over the game window opens a Radio Station dialog in the game's style: station list, logo, song that is playing, previous / next station, skip song, music and sound effect volumes.
-    - Cheat box commands: `Radio`, `Radio <station>`, `Radio auto`, `RadioNext`, `RadioPrev`, `RadioSkip`.
+    - Cheat box commands: `Radio`, `Radio <station>`, `Radio auto`, `RadioNext`, `RadioPrev`, `RadioSkip`; debug commands `RadioClip` and `RadioInfo` for station makers (off by default).
+    - Texts in every language of the game.
 
     **Adding a station**
 
-    Create a folder in `Documents\SimCity 4\Plugins\085-radio-stations` (for example `Jazz FM`), put the MP3 files directly in it, optionally a square `logo.png`, and restart the game. The odd-numbered folder is never touched by sc4pac. The full manual "Creating a Radio Station" (PDF) is included in the STEX download.
+    Create a folder in `Documents\SimCity 4\Plugins\085-radio-stations` (for example `Jazz FM`), put the MP3 files directly in it (or one `Jazz FM.sc4radio` pack), optionally a square `logo.png` and `DJ`, `Jingle` and `Commercials` subfolders, and restart the game. The odd-numbered folder is never touched by sc4pac. The full manual "Creating a Radio Station" (PDF) is included in the STEX download.
 
     **Source code and support**
 
@@ -51,7 +55,7 @@ info:
 
 ---
 assetId: ulisse-wolf-sc4-radio-station
-version: "1.0.0"
-lastModified: "2026-11-29T02:25:27Z"
+version: "1.1.1"
+lastModified: "2026-11-29T18:50:46Z"
 nonPersistentUrl: "https://community.simtropolis.com/files/file/37754-sc4-radio-station/?do=download"
-url: "https://github.com/UlisseWolf/SC4Radio-Station/releases/download/v1.0.0/SC4RadioStation-v1.0.0-win32.zip"
+url: "https://github.com/UlisseWolf/SC4Radio-Station/releases/download/v1.1.1/SC4RadioStation-v1.1.1-win32.zip"
