@@ -1,0 +1,65 @@
+# TODO - missing props 0x5ab72d11, 0x7aa00009 (not found in any package; 40x in PLOP_3x4_Smelting_Works)
+group: ionionion
+name: omco-smelting-works
+version: "1.0"
+subfolder: 400-industrial
+info:
+  summary: OMCo Smelting Works
+  description: |-
+    Lot Details and Information
+
+    Ploppable Version:
+
+    Lot size: 3 x 4 tiles
+
+    Menu position:     Building: Landmark
+
+    Jobs: 152 ID
+
+    Plop cost: § 3536
+
+    Bulldoze cost: § 239
+
+    Max. Fire Stage: 3
+
+    Power consumption: 32 MWh/month
+
+    Water consumption: 20 Gallons/month
+
+    Air pollution: 24 over 16 tiles
+
+    Water pollution: 15 over 20 tiles
+
+    Garbage pollution: 4 over 0 tiles
+
+    This package is part of the "Old Mining Co. series"
+
+    Installation
+
+    Extract file from the .zip.in \\My Docs\\SimCity 4\\Plugins\\
+
+    Dependencies
+
+    [OMCo Diggings and huts](https://www.simtropolis.com/stex/details.cfm?id=25706)
+
+    Disclaimer
+
+    The usage of this download is on your own risk. I try to test my lots extensively, so they should work properly, but errors may still exist. Feel free to modify the lots for yourself and show them in your City Journals
+
+    Credits
+
+    Thanks to ... ”SimCity Community”
+  author: ionionion
+  website: https://community.simtropolis.com/files/file/25725-omco-smelting-works/
+  images:
+    - https://www.simtropolis.com/objects/screens/0004/15fd4d8543c68ee53c829309316816a8-Smelting_Works.jpg
+dependencies:
+  - ionionion:omco-diggings-and-huts
+assets:
+  - assetId: ionionion-omco-smelting-works
+
+---
+assetId: ionionion-omco-smelting-works
+version: "1.0"
+lastModified: "2011-01-18T14:11:13Z"
+url: https://community.simtropolis.com/files/file/25725-omco-smelting-works/?do=download
