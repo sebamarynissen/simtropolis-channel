@@ -1,0 +1,25 @@
+# TODO - missing props 0x58a42b7a, 0x98a6bb1b, 0x98a70e8c (not found in any package; 4x in medievalferry)
+group: ionionion
+name: medieval-ferry
+version: "1.0"
+subfolder: 700-transit
+info:
+  summary: Medieval Ferry
+  description: |-
+    A functional medieval passenger ferry
+
+    Dependencies: [Modular Medieval Port](https://www.simtropolis.com/stex/details.cfm?id=23513)
+  author: ionionion
+  website: https://community.simtropolis.com/files/file/24177-medieval-ferry/
+  images:
+    - https://www.simtropolis.com/objects/screens/0008/41844061300fc1ccb07772f87a84d622-MedievalFerry.jpg
+dependencies:
+  - ionionion:modular-medieval-port
+assets:
+  - assetId: ionionion-medieval-ferry
+
+---
+assetId: ionionion-medieval-ferry
+version: "1.0"
+lastModified: "2010-06-19T14:10:47Z"
+url: https://community.simtropolis.com/files/file/24177-medieval-ferry/?do=download
