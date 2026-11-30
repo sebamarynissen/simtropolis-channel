@@ -1,14 +1,14 @@
 ---
 assetId: aspct-sc4-options-api
-version: "0.1.1"
-lastModified: "2026-11-28T17:17:13Z"
+version: "0.1.2"
+lastModified: "2026-11-30T01:33:07Z"
 nonPersistentUrl: "https://community.simtropolis.com/files/file/37751-sc4-options-api-dll/?do=download"
-url: "https://github.com/aspctt/sc4-options-api/releases/download/0.1.1/sc4-options-api-0.1.1.zip"
+url: "https://github.com/aspctt/sc4-options-api/releases/download/0.1.2/sc4-options-api-0.1.2.zip"
 
 ---
 group: "aspct"
 name: "sc4-options-api"
-version: "0.1.1"
+version: "0.1.2"
 subfolder: "150-mods"
 dependencies:
   - "config:sc4-edition-windows-digital"
@@ -17,7 +17,7 @@ assets:
 - assetId: "aspct-sc4-options-api"
   withChecksum:
   - include: "/SC4OptionsAPI.dll"
-    sha256: BA80B5EF18410F8B802D9B7A2930008A02A9B94632E270D9079A2F0E5F2B0C5E
+    sha256: 3E71E38166446FC6A0CC7264E482F1BE9CC8BAFDF1AD14AB21AB580AAE101D15
   - include: "/SC4OptionsAPI.ini"
     sha256: D35638AFC81E2B66C2DCDDFEE0E517A647C4CBFB9EAF0CE1475773141D94F3CE
     isIni: true
