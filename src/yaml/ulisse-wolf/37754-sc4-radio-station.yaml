@@ -1,7 +1,7 @@
 group: ulisse-wolf
 name: sc4-radio-station
 subfolder: 150-mods
-version: "1.1.1"
+version: "1.3.0"
 dependencies:
   - config:sc4-edition-windows-digital
 assets:
@@ -10,33 +10,35 @@ assets:
       - /SC4RadioStation.dat
     withChecksum:
       - include: /SC4RadioStation.dll
-        sha256: 9D9CDB2B37D8557DD0A358085CA30B30D34C8CAEE47FFEC48988B7EBCF82EBCB
+        sha256: 4EDB992F784EC49C5FC5053384284C7A0D5FA55CC531F1716B39DF3D7462A0DD
       - include: /SC4RadioStation.ini
-        sha256: 94F597979CE61314BC4185839FAAE132ABEA78F41E8F2620D16BF9866057B2CD
+        sha256: 87ADA16ABCDC5FA77A37C3C1A09B677C4B14B7BD8DFC57EA8392D88B6517ABCD
         isIni: true
 
 info:
-  summary: A DLL plugin that lets you choose the radio station and add your own stations from MP3 files or a single .sc4radio pack
+  summary: A DLL plugin that lets you choose the radio station and add your own stations as .sc4radio packs
   conflicts: Only compatible with game version 1.1.641, the Windows digital edition.
   description: |-
     SC4Radio-Station lets you choose the radio station in SimCity 4 and hear only its music. By default the game plays the Region station in the region view and the Mayor station in a city; with this plugin the station you pick keeps playing everywhere.
 
     **What it can do**
 
-    - Lock any station: the game's own Region and Mayor stations, or your own. The choice is remembered at the next start, and switching station starts the new music at once.
-    - Custom stations without configuration: every folder of audio files (MP3, WAV, XA, M3U, PLS) in `Plugins\085-radio-stations` is a station, named after the folder.
-    - Station packs: a whole station (songs, DJ announcements, jingles, commercials and logo) in one `.sc4radio` file, played straight from the file. Packs can be made with the included `make_station_dat.py` or with SC4 Modding Suite.
-    - DJ announcements, jingles and commercials between songs, like the game's stations, with adjustable chances in the INI (the plugin also fixes the game's radio so that custom stations really play them).
-    - No pause between songs (`SongGap` in the INI).
-    - Station logos from `logo.png` or any image in the station folder, or a logo with the station's initials.
-    - Songs in album order: by ID3 track number, else by the number at the start of the file name, instead of the game's random shuffle.
+    - Lock any station: the game's own music, shown as Genesis Wave FM (Region) and City Hall FM (Mayor) with original logos, or your own stations. The choice is remembered at the next start, and switching station starts the new music at once.
+    - Custom stations as `.sc4radio` packs: one file with the songs, DJ announcements, jingles, commercials, logo and station name, played straight from the file.
+    - Stations live in `Plugins\160-radio-stations`, one pack per subfolder. Station packages installed by sc4pac in `150-mods` are loaded too.
+    - DJ announcements, jingles and commercials between songs, each station with its own, with adjustable chances in the INI.
+    - No pause between songs, and songs in album order (ID3 track number or file name) instead of the game's random shuffle.
     - A radio button over the game window opens a Radio Station dialog in the game's style: station list, logo, song that is playing, previous / next station, skip song, music and sound effect volumes.
     - Cheat box commands: `Radio`, `Radio <station>`, `Radio auto`, `RadioNext`, `RadioPrev`, `RadioSkip`; debug commands `RadioClip` and `RadioInfo` for station makers (off by default).
-    - Texts in every language of the game.
+    - Texts in every language of the game. A compact log, with `DebugLog=true` for bug reports.
 
     **Adding a station**
 
-    Create a folder in `Documents\SimCity 4\Plugins\085-radio-stations` (for example `Jazz FM`), put the MP3 files directly in it (or one `Jazz FM.sc4radio` pack), optionally a square `logo.png` and `DJ`, `Jingle` and `Commercials` subfolders, and restart the game. The odd-numbered folder is never touched by sc4pac. The full manual "Creating a Radio Station" (PDF) is included in the STEX download.
+    Make a `.sc4radio` pack from a folder of MP3 files (optionally with `logo.png` and `DJ`, `Jingle`, `Commercials` subfolders) with `make_station_dat.py` from the STEX download, or with the Radio Station editor of SC4 Modding Suite. Put it in its own folder in `Documents\SimCity 4\Plugins\160-radio-stations` and restart the game. The full manual "Creating a Radio Station" (PDF) is included in the STEX download.
+
+    **Updating from 1.2.0 or older**
+
+    Stations of loose MP3 files in `085-radio-stations` are no longer loaded: make a pack of each one and put it in `160-radio-stations`.
 
     **Source code and support**
 
@@ -44,7 +46,7 @@ info:
   warning: |-
     Music must be turned on in the game's Audio Options.
 
-    Custom stations go in `Plugins\085-radio-stations\<Station>\` (created at the first start). The settings are in `SC4RadioStation.ini` next to the DLL, in the `150-mods` folder of your Plugins; you never need to edit it to add stations.
+    Custom stations go in `Plugins\160-radio-stations\<Station>\` (created at the first start), one `.sc4radio` pack per folder. The settings file is installed in the root of your Plugins folder as `SC4RadioStation_sc4pacnew.ini`: rename it to `SC4RadioStation.ini` to use it (without it the plugin uses its default settings). You never need to edit it to add stations.
   author: Ulisse Wolf
   website: https://community.simtropolis.com/files/file/37754-sc4-radio-station/
   images:
@@ -55,7 +57,7 @@ info:
 
 ---
 assetId: ulisse-wolf-sc4-radio-station
-version: "1.1.1"
-lastModified: "2026-11-29T18:50:46Z"
+version: "1.3.0"
+lastModified: "2026-11-30T02:16:12Z"
 nonPersistentUrl: "https://community.simtropolis.com/files/file/37754-sc4-radio-station/?do=download"
-url: "https://github.com/UlisseWolf/SC4Radio-Station/releases/download/v1.1.1/SC4RadioStation-v1.1.1-win32.zip"
+url: "https://github.com/UlisseWolf/SC4Radio-Station/releases/download/v1.3.0/SC4RadioStation-v1.3.0-win32.zip"
