@@ -1,0 +1,62 @@
+# TODO - missing props 0x1ab86abb, 0x5ab72d11, 0x7aa00009, 0x9ab86352 (not found in any package; 12x in PLOP_2x2_Headframe)
+group: ionionion
+name: omco-headframe
+version: "1.0"
+subfolder: 400-industrial
+info:
+  summary: OMCo Headframe
+  description: |-
+    Lot Details and Information
+
+    Ploppable Version:
+
+    | Property | Value |
+    |---|---|
+    | Lot size | 2 x 2 tiles |
+    | Menu position | Building: Landmark |
+    | Jobs | 387 ID |
+    | Plop cost | § 8968 |
+    | Bulldoze cost | § 606 |
+    | Max. Fire Stage | 2 |
+    | Power consumption | 1 MWh/month |
+    | Water consumption | 2 Gallons/month |
+    | Air pollution | 10 over 16 tiles |
+    | Water pollution | 30 over 20 tiles |
+    | Garbage pollution | 4 over 0 tiles |
+
+    This package is part of the "Old Mining Co. series"
+
+    Headframe built to be used in conjunction with the dirt-heap and 18m Scaffolds ( part of Old Mining Co.)
+
+    for a good outcome paint the edge of the LOT with flora item , also part of the O. M. Co.
+
+    Suggestion to be used with:
+
+    [OMCo Scaffolds](https://www.simtropolis.com/stex/details.cfm?id=25708)
+
+    [OMCo Filling Gravel](https://www.simtropolis.com/stex/details.cfm?id=25709)
+
+    Disclaimer
+
+    The usage of this download is on your own risk. I try to test my lots extensively, so they should work properly, but errors
+
+    may still exist. Feel free to modify the lots for yourself and show them in your City Journals
+
+    Credits
+
+    Thanks to ... ”SimCity Community”
+  author: ionionion
+  website: https://community.simtropolis.com/files/file/25712-omco-headframe/
+  images:
+    - https://www.simtropolis.com/objects/screens/0009/47a280d60660edaf5939498d8f114a26-Headframe1.jpg
+    - https://www.simtropolis.com/objects/screens/0009/47a280d60660edaf5939498d8f114a26-Headframe2.jpg
+dependencies:
+  - ionionion:omco-diggings-and-huts
+assets:
+  - assetId: ionionion-omco-headframe
+
+---
+assetId: ionionion-omco-headframe
+version: "1.0"
+lastModified: "2011-01-16T23:12:11Z"
+url: https://community.simtropolis.com/files/file/25712-omco-headframe/?do=download
