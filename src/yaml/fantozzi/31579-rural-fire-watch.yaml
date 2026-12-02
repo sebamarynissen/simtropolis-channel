@@ -1,6 +1,6 @@
 group: fantozzi
 name: rural-fire-watch
-version: "1.0-1"
+version: "2.0"
 subfolder: 610-safety
 info:
   summary: A small fire station with a wider radius than the Maxis Grand Fire Station
@@ -14,18 +14,12 @@ info:
     - https://www.simtropolis.com/objects/screens/monthly_2017_04/rfw.jpg.e5d7204049ef0a5bd9d5e323fedbac4d.jpg
 dependencies:
   - simmer2:mega-prop-pack-vol1
+  - fordoniak:modernizm-house-models
 assets:
   - assetId: fantozzi-rural-fire-watch
-  - assetId: fantozzi-rural-fire-watch-model
 
 ---
 assetId: fantozzi-rural-fire-watch
-version: "1.0-1"
-lastModified: "2026-11-16T07:04:18Z"
-url: https://community.simtropolis.com/applications/core/interface/file/attachment.php?id=129580
-
----
-assetId: fantozzi-rural-fire-watch-model
-version: "1.0"
-lastModified: "2026-11-21T11:41:08Z"
-url: https://community.simtropolis.com/applications/core/interface/file/attachment.php?id=129799
+version: "2.0"
+lastModified: "2026-11-27T12:56:19Z"
+url: https://community.simtropolis.com/applications/core/interface/file/attachment.php
