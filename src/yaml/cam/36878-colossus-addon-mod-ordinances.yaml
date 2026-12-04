@@ -10,19 +10,21 @@ assets:
     exclude:
       - "/CAM_Maxis_Ordinance_Overhaul_Mod.dat"  # contains duplicate files that are not needed
 info:
-  summary: "Colossus Addon Mod Ordinances – alters the original SimCity 4 ordinances and adds new ones"
+  summary: "Colossus Addon Mod Ordinances – revises the Maxis ordinances and adds new ones"
   conflicts: "Only compatible with game version 1.1.641, the Windows digital edition."
   description: |-
-    **Colossus Addon Mod - Ordinances** is a dependency for CAM, but is suitable for players without CAM as well, including those using SPAM or the Vanilla game.
+    **Colossus Addon Mod - Ordinances** is a dependency for CAM, but it also suits players without CAM, including those using SPAM or the vanilla game.
 
-    This mod alters the Maxis ordinances by introducing new effects and revising existing ones, giving ordinances a more influential role in the growth of the city.
+    The mod revises the 19 Maxis ordinances, with new costs and new or stronger effects, giving ordinances a more influential role in the growth of the city. It also adds new ordinances, starting with **Paying Parking**, an income ordinance: some ordinances promote urban development, others earn you money at the expense of influence.
 
-    It also introduces new ordinances that will allow you to modify development based on the ordinances you select. Some may promote urban development, but others will earn you money at the expense of influence.
+    The online documentation lists the costs and effects of every ordinance and helps you choose the right ones for your city: [Ordinances guide](https://camteam.github.io/docs/feature-guides/ordinances/).
 
+    The source of the mod is on [GitHub](https://github.com/CAMTeam/Colossus-Addon-Mod-Ordinances), where you can also report issues.
   author: "CAM Team"
   websites:
-  - "https://www.sc4evermore.com/index.php/downloads/download/45-colossus-addon-mod-cam/386-colossus-addon-mod-ordinances"
+  - "https://camteam.github.io/docs/feature-guides/ordinances/"
   - "https://community.simtropolis.com/files/file/36878-colossus-addon-mod-ordinances/"
+  - "https://www.sc4evermore.com/index.php/downloads/download/45-colossus-addon-mod-cam/386-colossus-addon-mod-ordinances"
 
 ---
 assetId: "cam-colossus-addon-mod-ordinances"
