@@ -1,0 +1,56 @@
+group: "cam"
+name: "universal-commercial-cap-fix"
+version: "2.0.0-2"
+subfolder: "150-mods"
+dependencies:
+- "null-45:sc4-resource-loading-hooks"  # for exemplar patching
+
+variants:
+- variant: { cam:universal-commercial-cap-fix:cap: "standard" }
+  assets:
+  - assetId: "cam-universal-commercial-cap-fix"
+    include:
+    - "/CAM_Universal_CAP_Fix_Vanilla.dat"
+- variant: { cam:universal-commercial-cap-fix:cap: "radical" }
+  assets:
+  - assetId: "cam-universal-commercial-cap-fix"
+    include:
+    - "/CAM_Universal_CAP_Fix_Radical.dat"
+
+info:
+  summary: "Universal Commercial CAP Fix – commercial demand from Real Highway and mass transit neighbor connections"
+  conflicts: "Only compatible with game version 1.1.641, the Windows digital edition."
+  description: |-
+    **Colossus Addon Mod - Universal Commercial CAP Fix** is the zero-day patch for the commercial demand cap relief that connections to neighbor cities provide. It is an Exemplar Patch on the Demand Simulator, so it works with CAM, SPAM and Vanilla games and with any RCI controller.
+
+    The Real Highway is built on the Dirtroad network, whose neighbor connections give only 1,000 cap relief in the base game. Both variants raise it to 50,000, half the relief of a Maxis Highway (100,000).
+
+    - **Vanilla**: the Real Highway fix only; every other network keeps the base game values.
+    - **Radical**: a less car-centric game. Neighbor connections by rail give 60,000 cap relief, and by subway, elevated rail and high-speed rail/monorail 80,000, close to a highway. Streets and one-way roads give 10,000, while water pipes and transmission lines take 1,000 (for balancing purposes).
+
+    The online documentation lists the values of both variants and helps you choose: [Universal CAP Fix guide](https://camteam.github.io/docs/feature-guides/universal-cap-fix/).
+
+    The source of the mod is on [GitHub](https://github.com/CAMTeam/Colossus-Addon-Mod-Universal-Commercial-CAP-Fix), where you can also report issues.
+
+  author: "CAM Team"
+  websites:
+  - "https://camteam.github.io/docs/feature-guides/universal-cap-fix/"
+  - "https://community.simtropolis.com/files/file/37181-colossus-addon-mod-universal-commercial-cap-fix/"
+  images:
+  - "https://www.simtropolis.com/objects/screens/monthly_2026_12/ColossusAddonMod-UniversalCommercialCAPFixLogoSquare1600.jpg.b549390a458c823d8a5523cad008e17e.jpg"
+
+variantInfo:
+- variantId: "cam:universal-commercial-cap-fix:cap"
+  description: Choose the type of fix to install. This patch changes the amount of demand cap relief provided by neighborhood connections.
+  values:
+  - value: "standard"
+    description: The Vanilla variant only raises the cap relief of Real Highway connections, from 1,000 to 50,000; every other network keeps the base game values.
+    default: true
+  - value: "radical"
+    description: The Radical variant makes the game less car-centric. Besides the Real Highway fix, it gives much more cap relief to rail (60,000) and to subway, elevated rail and high-speed rail/monorail connections (80,000), some to streets and one-way roads, and a small penalty to water pipes and transmission lines.
+
+---
+assetId: "cam-universal-commercial-cap-fix"
+version: "2.0.0-2"
+lastModified: "2026-05-29T16:36:22Z"
+url: "https://community.simtropolis.com/files/file/37181-colossus-addon-mod-universal-commercial-cap-fix/?do=download"
