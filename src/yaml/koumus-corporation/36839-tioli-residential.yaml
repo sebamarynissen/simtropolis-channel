@@ -1,0 +1,122 @@
+# TODO - missing props 0x11caaba8, 0x36b9910b, 0xb1e0208b, 0xc2179f00, 0xcfc33814, 0xefc3554b (not found in any package; 56x in 11 lots: KMS parking tzt, KMS Old Lidingo Mjolnarstigen 13 garden flat, KMS Old Lidingo Mjolnarstigen 13 garden flat LC …)
+group: koumus-corporation
+name: tioli-residential
+version: "1.0.0"
+subfolder: 200-residential
+info:
+  summary: Take It Or Leave It pack
+  description: |-
+    This is a collection of several projects that I wanted to share in case I never complete them as full sets.
+
+    **Lidingö Villas revisited**
+
+    You may remember these from a few years ago. All models are redone with more accurate measurements and coordinated textures. They are also a study of self illumination as a way to cope with gmax shadows. Includes a new one too, the early modern Kyttingevägen. They are growable on 1x2, 2x3, 2x4, 3x2 lots as seen above, all have an occupancy of 6, they grow well if you have a Maxis blocker and few competing BATs with higher stats. All grow only with **Chicago tileset** checked, except for Kyttingevägen(bottom left in pic), which only appears when **New York tileset** is checked
+
+    **Lidingö Villas angular**
+
+    The same villas rotated, mostly diagonal, some FAR3. All eye candy lots, including hedges and tree patches, found in the health and police menu (This was modded before custom menus were a thing)
+
+    **Maxi's Despret Consulting redo and modularization**
+
+    It doesn't have the shiny curve segment that you are familiar with from the base game, only the most basic pieces. The model and textures are loosely based on Axel Springer Passage in Berlin, but if you look carefully, you will notice that the glass texture is the same as the back of the Maxis building, only a different colour. Pieces come as ploppable Landmarks with jobs around 60 CO€€€ for 1x1 and around 120 CO€€€ for 1x2. Includes ground floor with skylights and rooftop atrium pieces, **found in the health menu.**
+
+    **3-5 floor versions of revisited Vasastan buildings**
+
+    You have seen these before also. 3 of my Vasastan buildings have been made more accurate in measurements and textures, also more suitable for smaller cities and towns, includes :
+
+    Döbelnsgatan 5 floor version 3x2 right corner R€€€
+
+    Drottninggatan 4 and 5 floor versions 1x2 right and left corner R€ and CS€
+
+    Dalagatan 3-5 floor versions 1x1 and 1x2 R€ and CS€
+
+    **Chicago tileset only**
+
+    **Lidingö Kyrkvägen**
+
+    Another familiar building redone to be more accurate. Comes as growable on 1x2 and 2x1 R€ medium density lots under  **New York tileset.**
+
+    **The tree, parking and other lots you see used in the above pictures can be found in the health menu.**
+
+    **Dependencies**
+
+    The tree family prop used requires the following :
+
+    [https://community.simtropolis.com/files/file/21640-simfox-treepack-2/](https://community.simtropolis.com/files/file/21640-simfox-treepack-2/)
+
+    [https://community.simtropolis.com/files/file/34720-agc-environment-dlc/](https://community.simtropolis.com/files/file/34720-agc-environment-dlc/)
+
+    [https://community.simtropolis.com/files/file/27001-vip-orange-aesculus/](https://community.simtropolis.com/files/file/27001-vip-orange-aesculus/)
+
+    [https://community.simtropolis.com/files/file/27008-vip-orange-fagus/](https://community.simtropolis.com/files/file/27008-vip-orange-fagus/)
+
+    [https://www.sc4evermore.com/index.php/downloads/download/22-dependencies/3-sc4d-LEX\-legacy-bsc-common-dependencies-pack](https://www.sc4evermore.com/index.php/downloads/download/22-dependencies/3-sc4d-lex-legacy-bsc-common-dependencies-pack)  (BSC MEGA Props - CP Vol01 and Vol2)
+
+    [https://www.sc4evermore.com/index.php/downloads/download/25-flora-fauna-and-mayor-mode-ploppables/27-sc4d-LEX\-legacy-bsc-vip-girafe-flora](https://www.sc4evermore.com/index.php/downloads/download/25-flora-fauna-and-mayor-mode-ploppables/27-sc4d-lex-legacy-bsc-vip-girafe-flora) (Ash, Beech, Birch, Common Spruce, Norway Maple, Rowan)
+  author: koumus corporation
+  website: https://community.simtropolis.com/files/file/36839-take-it-or-leave-it-pack/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2025_04/upload5.jpg.17789a0bcb81bd9242e9e0752e335866.jpg
+dependencies:
+  - agc:environment-dlc-props
+  - bsc:mega-props-cp-vol01
+  - bsc:mega-props-cp-vol02
+  - girafe:birches
+  - koumus-corporation:tioli-props
+  - orange:fagus
+assets:
+  - assetId: koumus-corporation-tioli-residential
+    exclude:
+      - "KMS TIOLI/Props/"
+      - "KMS TIOLI/Textures/"
+      - "KMS TIOLI/Buildings/KMS Maxis Redo Despret Consulting/"
+
+---
+group: koumus-corporation
+name: tioli-props
+version: 1.0.0
+subfolder: 100-props-textures
+info:
+  summary: Props, textures and filler lots from the Take It or Leave It pack
+  author: koumus corporation
+  website: https://community.simtropolis.com/files/file/36839-take-it-or-leave-it-pack/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2025_04/upload5.jpg.17789a0bcb81bd9242e9e0752e335866.jpg
+dependencies:
+  - agc:environment-dlc-props
+  - bsc:mega-props-cp-vol01
+  - bsc:mega-props-cp-vol02
+  - girafe:birches
+  - girafe:chestnuts
+  - girafe:common-spruces
+  - girafe:norway-maples
+  - girafe:rowan-trees
+  - orange:fagus
+  - simfox:treepack-vol02
+assets:
+  - assetId: koumus-corporation-tioli-residential
+    include:
+      - "KMS TIOLI/Props/"
+      - "KMS TIOLI/Textures/"
+
+---
+group: koumus-corporation
+name: despret-consulting
+version: 1.0.0
+subfolder: 360-landmark
+info:
+  summary: Maxis Redo Despret Consulting landmark from the Take It or Leave It pack
+  author: koumus corporation
+  website: https://community.simtropolis.com/files/file/36839-take-it-or-leave-it-pack/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2025_04/upload5.jpg.17789a0bcb81bd9242e9e0752e335866.jpg
+assets:
+  - assetId: koumus-corporation-tioli-residential
+    include:
+      - "KMS TIOLI/Buildings/KMS Maxis Redo Despret Consulting/"
+
+---
+assetId: koumus-corporation-tioli-residential
+version: "1.0.0"
+lastModified: "2026-06-06T05:00:21Z"
+url: https://community.simtropolis.com/files/file/36839-take-it-or-leave-it-pack/?do=download

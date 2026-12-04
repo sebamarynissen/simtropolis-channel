@@ -1,0 +1,42 @@
+group: koumus-corporation
+name: sergels-torg
+version: "1.0.2"
+subfolder: 700-transit
+info:
+  summary: Sergels Torg
+  description: |-
+    Another development from the Norrmalm regulation. The busiest square in Stockholm and entrance to the central station of the Stockholm metro network and Sergelgången, a large underground network of passages with shops connecting with the nearby shopping centers.
+
+    5x2 overhanging lot designed for slight diagonal curve on the lower left corner, works as a subway station with :
+
+    capacity of 74.000
+
+    a Landmark effect of 40 across 28 tiles and some Mayor rating boost
+
+    260 jobs to compensate for the underground shops
+
+    Found in the misc transport menu
+
+    The filler lot ( 12 C$$ jobs, never grows ) can be accessed through the 'buildingplop' menu, right below 'Sergelstan Sergels Torg'.
+
+    Required (for the lamps to appear and access the filler lot):
+
+    [https://community.simtropolis.com/files/file/34674-sergelstaden-props?do=embed](https://community.simtropolis.com/files/file/34674-sergelstaden-props?do=embed)
+
+    [https://community.simtropolis.com/files/file/21118-simcity-4-extra-cheats-plugin?do=embed](https://community.simtropolis.com/files/file/21118-simcity-4-extra-cheats-plugin?do=embed)
+  author: koumus corporation
+  website: https://community.simtropolis.com/files/file/34696-sergels-torg/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2021_10/61567d6445390_sergelfront.jpg.dcc4c7eb4d03c089dd7d8884325b180d.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_10/side.jpg.028b1739a58bb5f32bde5f1b4346577c.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_10/61567d72e7fb3_nite(3).jpg.8b2cd4c52422d708d04ad5c3830b8051.jpg
+dependencies:
+  - koumus-corporation:sergelstaden-props
+assets:
+  - assetId: koumus-corporation-sergels-torg
+
+---
+assetId: koumus-corporation-sergels-torg
+version: "1.0.2"
+lastModified: "2021-10-01T17:22:04Z"
+url: https://community.simtropolis.com/files/file/34696-sergels-torg/?do=download
