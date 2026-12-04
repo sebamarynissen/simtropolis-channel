@@ -24,9 +24,9 @@ assets:
 
 info:
   summary: "Modern graphics, play and mod options for SimCity 4"
-  conflicts: "Only compatible with game version 1.1.641, the Windows digital edition. Does the same job as SC4 Graphics Options, which it leaves out while both are installed, so uninstall null-45:sc4-graphics-options. Its intro and pause settings are the -Intro:off and -gp launch options."
+  conflicts: "Only compatible with game version 1.1.641, the Windows digital edition. Does the same job as SC4 Graphics Options, which it leaves out while both are installed, so uninstall null-45:sc4-graphics-options. Its intro and pause settings are in the Play Options window."
   description: |-
-    SC4 Options API takes over SimCity 4's graphics options. The game picks its graphics settings from `Graphics Rules.sgr` and `Video Cards.sgr`, two files from 2003 that know no graphics card made since, and SC4 Options API builds those settings into the plugin and rebuilds the Graphic Options window, so the graphics change in the game without launch options or ini files. Next comes a Mod Options menu, where every DLL mod that supports it lists its settings to change in the game.
+    SC4 Options API takes over SimCity 4's graphics and play options. The game picks its graphics settings from `Graphics Rules.sgr` and `Video Cards.sgr`, two files from 2003 that know no graphics card made since, and SC4 Options API builds those settings into the plugin and rebuilds the Graphic Options and Play Options windows, so the settings change in the game without launch options or ini files. Next comes a Mod Options menu, where every DLL mod that supports it lists its settings to change in the game.
 
     **What changes**
 
@@ -37,6 +37,8 @@ info:
     * Fullscreen, Borderless or Windowed, with Borderless for every renderer, the game's own DirectX 7 and scd3d11 included.
 
     * A renderer choice: Vulkan through scvk, DirectX 11 through scd3d11, Software, or Legacy Hardware, the game's own DirectX 7. With scvk 0.8.0 or newer, a new screen size or window mode takes effect at once.
+
+    * Play Options keeps the stock checkboxes and adds Skip Intro Videos, Pause When Unfocused and Use OS' Crash Handler, in place of `-Intro:off`, `-gp` and `-ExceptionHandling:off`. The intro videos are skipped and a crash goes to Windows unless you change them there.
 
     * Launch options such as `-r`, `-f`, `-w` and `-d` only count for that launch, and with `-UserDir` your settings stay in that folder.
 
