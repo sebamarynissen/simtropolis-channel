@@ -1,17 +1,29 @@
 group: cam
 name: maxis-buildings-blocker
-version: "1.0.0"
+version: "1.0.1"
 subfolder: 900-overrides
 info:
   summary: Hides the Maxis buildings replaced by the CAM from the build menus
   description: |-
-    Removes 67 Maxis civic, park, reward, utility and power buildings from the build menus, so that only their CAM versions remain.
-    The Casino and Opera House lots are disabled as well, to avoid a duplicate copy of the building.
-    Maxis buildings already placed in a city are not affected.
+    The Colossus Addon Mod replaces many Maxis civic, park, reward, utility and power buildings with its own versions.
+    This blocker removes 67 of those Maxis buildings from the build menus, so that only the CAM version of each building is left.
+    It also disables the Maxis Casino and Opera House lots, which would otherwise show a second copy of a building.
+
+    Each blocked building keeps all its values: only Item Icon, Item Order and Lot Resource Key are removed.
+    Maxis buildings already placed in a city are not affected and keep working.
+
+    This version replaces the `CAM_Maxis_Buildings_Blocker.dat` included in SC4 System Integration Module (SIM) 4.0.1, which still left several Maxis buildings, the power plants among them, in the menus.
+
+    Requires SC4 System Integration Module (SIM) 4.0.1 or later, which provides the CAM copies of the blocked buildings: without it, the blocked buildings cannot be built at all.
+    Works only with the digital version (1.1.641) of SimCity 4. No DLL is required.
+
+    Full list of blocked buildings: https://camteam.github.io/docs/feature-guides/maxis-buildings-blocker/
   author: CAM Team
-  website: https://community.simtropolis.com/files/file/37682-colossus-addon-mod-maxis-buildings-blocker/
+  websites:
+  - "https://camteam.github.io/docs/feature-guides/maxis-buildings-blocker/"
+  - "https://community.simtropolis.com/files/file/37682-colossus-addon-mod-maxis-buildings-blocker/"
   images:
-    - https://www.simtropolis.com/objects/screens/monthly_2026_10/Maxis_Buildings_Blocker_Simtropolis.thumb.png.71fb3317771a57013f4c9a7c3d873fde.png
+    - https://www.simtropolis.com/objects/screens/monthly_2026_12/ColossusAddonMod-MaxisBuildingsBlockerLogoSquare1600.jpg.5bd72d4ded0ccf595f76a3d334886b14.jpg
 
 assets:
   - assetId: cam-maxis-buildings-blocker
@@ -20,6 +32,6 @@ assets:
 
 ---
 assetId: cam-maxis-buildings-blocker
-version: "1.0.0"
-lastModified: "2026-10-26T01:46:53Z"
-url: https://community.simtropolis.com/files/file/37682-colossus-addon-mod-maxis-buildings-blocker/?do=download
+version: "1.0.1"
+lastModified: "2026-12-05T10:03:11Z"
+url: https://github.com/CAMTeam/Colossus-Addon-Mod-Maxis-Buildings-Blocker/releases/download/v1.0.1/Colossus_Addon_Mod_-_Maxis_Buildings_Blocker_V_1.0.1.zip
