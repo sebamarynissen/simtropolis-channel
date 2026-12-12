@@ -25,7 +25,7 @@ export default {
 	// 110 = Transportation
 	110: '700-transit',
 	// 111 = Automata
-	111: '710-automata',
+	111: '780-automata',
 	// 112 = Gameplay Mods
 	112: '150-mods',
 	// 113 = Graphical Mods

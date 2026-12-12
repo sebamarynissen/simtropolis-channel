@@ -216,7 +216,7 @@ const descriptorMap = {
 	civics: '600-civics',
 	civic: '600-civics',
 	services: '600-civics',
-	automata: '710-automata',
+	automata: '780-automata',
 	transport: '700-transit',
 	'mmp(s)': '180-flora',
 	mod: '150-mods',
