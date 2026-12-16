@@ -113,7 +113,7 @@ export default class Downloader {
 	async handleAsset(asset) {
 		let spinner;
 		if (process.env.NODE_ENV !== 'test') {
-			spinner = ora(`Downloading ${asset.url}`).start();
+			spinner = ora(`Processing ${asset.url}`).start();
 		}
 		const [error, download] = await attempt(() => this.download(asset));
 		if (error) {
@@ -127,7 +127,12 @@ export default class Downloader {
 		// Now extract the asset to a temp folder and then read in all files, 
 		try {
 			let destination = await tmp.dir();
-			await this.extract(download, destination.path);
+			let result = await this.extract(download, destination.path);
+			if (!result) {
+				const extension = path.extname(download.path);
+				spinner?.fail(`Skipping ${asset.url}, not a valid archive (${extension})`);
+				return;
+			}
 			let [info] = await Promise.all([
 				this.inspectAsset(destination.path),
 				download.cleanup(),
@@ -150,6 +155,14 @@ export default class Downloader {
 	// Extracts the downloaded asset using the sc4pac extract command.
 	async extract(download, destination) {
 
+		// First of all we'll check the extension of the asset. Some extensions 
+		// are not archives, meaning they can't contain a metadata.yaml file in 
+		// it either! Perhaps that in the future Simtropolis supports 
+		// metadata.yaml as separate asset as well, but in that case it will 
+		// need to be handled upstream.
+		const ext = path.extname(download.path);
+		if (!ext.match(/\.(zip|rar|tar|gz|tgz|exe|7z)$/)) return false;
+
 		// The `sc4pac extract` command needs the filename to properly work, so 
 		// we have to read this from the .checked file.
 		const assetInfo = JSON.parse(
@@ -168,6 +181,7 @@ export default class Downloader {
 		cp.execSync(`"${sevenZip}" x "${assetPath}" -o"${destination}"`);
 		await fs.promises.unlink(assetPath);
 		await fs.promises.unlink(download.assetInfoFile);
+		return true;
 
 	}
 
