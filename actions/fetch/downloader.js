@@ -129,8 +129,7 @@ export default class Downloader {
 			let destination = await tmp.dir();
 			let result = await this.extract(download, destination.path);
 			if (!result) {
-				const extension = path.extname(download.path);
-				spinner?.fail(`Skipping ${asset.url}, not a valid archive (${extension})`);
+				spinner?.fail(`Skipping ${asset.url}, not a valid archive`);
 				return;
 			}
 			let [info] = await Promise.all([
@@ -155,23 +154,24 @@ export default class Downloader {
 	// Extracts the downloaded asset using the sc4pac extract command.
 	async extract(download, destination) {
 
-		// First of all we'll check the extension of the asset. Some extensions 
-		// are not archives, meaning they can't contain a metadata.yaml file in 
-		// it either! Perhaps that in the future Simtropolis supports 
-		// metadata.yaml as separate asset as well, but in that case it will 
-		// need to be handled upstream.
-		const ext = path.extname(download.path);
-		if (!ext.match(/\.(zip|rar|tar|gz|tgz|exe|7z)$/)) return false;
-
 		// The `sc4pac extract` command needs the filename to properly work, so 
 		// we have to read this from the .checked file.
 		const assetInfo = JSON.parse(
 			String(await fs.promises.readFile(download.assetInfoFile)),
 		);
 
-		// Copy the downloaded asset to the temp folder with the correct name.
+		// Ensure that the asset is actually an archive that we can extract. 
+		// Some assets on the STEX are plain files (.dat, .sc4, .bld, ...) 
+		// which don't make sense to extract, as they surely can't conain a 
+		// metadata.yaml file - which is what we're looking for here!
 		const assetDir = path.join(destination, 'asset');
 		const assetPath = path.join(assetDir, assetInfo.filename[0]);
+		const ext = path.extname(assetPath);
+		if (ext && !ext.match(/\.(zip|rar|tar|gz|tgz|7z)/)) {
+			return false;
+		}
+
+		// Copy the downloaded asset to the temp folder with the correct name.
 		await fs.promises.mkdir(assetDir);
 		await fs.promises.copyFile(
 			download.path,
