@@ -70,9 +70,18 @@ jobs:
     outputs:
       has-new-content: ${{ steps.fetch.outputs.has-new-content }}
 
-  deploy:
+  # PRs merged by this workflow use the GITHUB_TOKEN, and pushes made with the
+  # GITHUB_TOKEN don't trigger other workflows. Hence we explicitly dispatch
+  # the "sc4pac CI" workflow on main, which builds the channel artifact. Once
+  # it completes, the "Deploy channel" workflow picks it up via workflow_run.
+  build-channel:
     needs: add-packages
     if: ${{ needs.add-packages.outputs.has-new-content == 'true' }}
-    uses: ./.github/workflows/deploy.yaml
-    secrets:
-      STEX_API_KEY: ${{ secrets.STEX_API_KEY }}
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Dispatch sc4pac CI
+        run: gh workflow run sc4pac.yaml --repo "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
