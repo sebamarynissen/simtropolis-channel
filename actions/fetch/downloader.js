@@ -13,6 +13,7 @@ import { parseAllDocuments } from 'yaml';
 import { kExtractedAsset, kFileNames, kFileInfo } from './symbols.js';
 import { SimtropolisError } from './errors.js';
 import attempt from './attempt.js';
+import { urlToFileId } from './util.js';
 
 // # Downloader
 // A helper class for downloading urls to a temp folder.
@@ -52,11 +53,22 @@ export default class Downloader {
 		const headers = {
 			'User-Agent': 'sc4pac/0.6',
 		};
-		const { SC4PAC_SIMTROPOLIS_TOKEN: token } = process.env;
+		const {
+			SC4PAC_SIMTROPOLIS_TOKEN: token,
+		} = process.env;
 		if (token) {
 			headers.Authorization = `SC4PAC-TOKEN-ST userkey="${token}"`;
 		}
-		const res = await fetch(url, { headers });
+		let res = await fetch(url, { headers });
+
+		// Some uploads with non-ascii slugs can return 403 on the slugged url.
+		// Retry once with canonical numeric file URL while keeping token auth.
+		if (res.status === 403) {
+			const fallback = getCanonicalDownloadUrl(url);
+			if (fallback && fallback !== url) {
+				res = await fetch(fallback, { headers });
+			}
+		}
 		if (res.status === 404) {
 			throw new Error(`${url} not found`);
 		}
@@ -101,7 +113,7 @@ export default class Downloader {
 	async handleAsset(asset) {
 		let spinner;
 		if (process.env.NODE_ENV !== 'test') {
-			spinner = ora(`Downloading ${asset.url}`).start();
+			spinner = ora(`Processing ${asset.url}`).start();
 		}
 		const [error, download] = await attempt(() => this.download(asset));
 		if (error) {
@@ -115,7 +127,11 @@ export default class Downloader {
 		// Now extract the asset to a temp folder and then read in all files, 
 		try {
 			let destination = await tmp.dir();
-			await this.extract(download, destination.path);
+			let result = await this.extract(download, destination.path);
+			if (!result) {
+				spinner?.fail(`Skipping ${asset.url}, not a valid archive`);
+				return;
+			}
 			let [info] = await Promise.all([
 				this.inspectAsset(destination.path),
 				download.cleanup(),
@@ -144,9 +160,18 @@ export default class Downloader {
 			String(await fs.promises.readFile(download.assetInfoFile)),
 		);
 
-		// Copy the downloaded asset to the temp folder with the correct name.
+		// Ensure that the asset is actually an archive that we can extract. 
+		// Some assets on the STEX are plain files (.dat, .sc4, .bld, ...) 
+		// which don't make sense to extract, as they surely can't conain a 
+		// metadata.yaml file - which is what we're looking for here!
 		const assetDir = path.join(destination, 'asset');
 		const assetPath = path.join(assetDir, assetInfo.filename[0]);
+		const ext = path.extname(assetPath);
+		if (ext && !ext.match(/\.(zip|rar|tar|gz|tgz|7z)/)) {
+			return false;
+		}
+
+		// Copy the downloaded asset to the temp folder with the correct name.
 		await fs.promises.mkdir(assetDir);
 		await fs.promises.copyFile(
 			download.path,
@@ -156,6 +181,7 @@ export default class Downloader {
 		cp.execSync(`"${sevenZip}" x "${assetPath}" -o"${destination}"`);
 		await fs.promises.unlink(assetPath);
 		await fs.promises.unlink(download.assetInfoFile);
+		return true;
 
 	}
 
@@ -251,6 +277,21 @@ export default class Downloader {
 		}
 	}
 
+}
+
+function getCanonicalDownloadUrl(url) {
+	try {
+		const parsed = new URL(url);
+		if (!parsed.pathname.startsWith('/files/file/')) return null;
+		if (parsed.searchParams.get('do') !== 'download') return null;
+		if (!parsed.searchParams.has('r')) return null;
+		const fileId = urlToFileId(parsed.href);
+		if (!Number.isFinite(fileId)) return null;
+		parsed.pathname = `/files/file/${fileId}/`;
+		return parsed.href;
+	} catch {
+		return null;
+	}
 }
 
 // # readMetadata(file)

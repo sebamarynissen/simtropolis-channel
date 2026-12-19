@@ -1,0 +1,69 @@
+group: rj-simas
+name: modern-camera
+version: "2.0.0"
+subfolder: 150-mods
+info:
+  summary: SC4 Modern Camera
+  description: |-
+    **\=====     SC4-ModernCamera     =====**
+
+    This mod ***completely changes the SimCity 4 Classic Camera into a more modern Mouse-Controlled camera.***
+
+    **Current Controls:**
+
+    -   WASD: Moves the camera (optional - can be disabled in-game)
+        -   Hold SHIFT to move faster
+    -   M3 + horizontal drag: Rotates the camera.
+    -   M3 + vertical drag: Adjusts the camera pitch.
+        -   In-game Option to Invert Vertical controls
+    -   Mouse wheel: New ***smooth zoom experience*****.**
+
+    ![camera_point.png.4dfb56cd8b5fcefa41d8d675de6b39b2.png](https://www.simtropolis.com/objects/attachments/monthly_2026_06/camera_point.png.4dfb56cd8b5fcefa41d8d675de6b39b2.png)
+
+    **Camera options are available in-game a NEW Modern Camera settings button in the upper-right corner of the screen.**
+
+    The ***settings window*** can switch between Modern and Classic camera mode in real time, reset the camera location, show the changelog, and open Advanced Settings for redraw aggression and diagnostics logging.  
+      
+    **What's new in 2.0.0**
+
+    Major release 2.0.0! Here are some of the key features (the full list is in the [release notes on GitHub](https://github.com/UncleUncleRj/SC4-ModernCamera/releases/tag/v2.0.0)):
+
+    -   Camera bookmarks: Ctrl+1 to Ctrl+8 saves a view, and 1 to 8 jumps back to it. Each city keeps its own.
+    -   ALT quick view: hold ALT to glide to the nearest Classic angle and zoom. Let go to spring back or stay where you are.
+    -   Q/E rotation: hold Q or E to turn the camera in Modern mode.
+    -   New camera tuning: Q/E speed, Shift pan boost, Smooth or Stepped wheel zoom, and invert options for Q/E and the wheel.
+    -   Console codes for every option: press Ctrl+X and type `ModernCamera` or `ModernCameraFix` (more are listed on GitHub).
+    -   Update notices in the news ticker when a new version comes out.
+    -   A new Help window that explains every option.
+    -   New camera activation button: click its small light to switch Modern Camera on and off without entering the menu.
+    -   Lots of bug fixes: U-Drive-It, right-click scrolling, performance and more.
+
+    If you enjoy the plugin, *please leave a review!*  
+      
+    **Discuss the plugin on the forums:**
+
+    [https://community.simtropolis.com/forums/topic/764328-new-modern-3d-camera-plugin/?do=embed](https://community.simtropolis.com/forums/topic/764328-new-modern-3d-camera-plugin/?do=embed)
+  author: Rj Simas
+  website: https://community.simtropolis.com/files/file/37462-sc4-modern-camera/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2026_06/sc4-moderncamera-modicon.png.b4db8d7347cd988adf2bf46a2b35e0d2.png
+    - https://www.simtropolis.com/objects/screens/monthly_2026_06/sc4_1.jpg.c512932498e98365eaf4a9d424dafdd0.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_06/sc4_2.jpg.c1a23b6aaae0c3aa4111c6f5351c6a8a.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_06/sc4_3.jpg.01c81f1ef3ef6f85d729b6b35806e8ca.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_06/sc4_4.jpg.3bf27ea7fcdf019c53b1dfced5ae80cb.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_06/sc4_5.jpg.7a77c616ed754fa5642dc03146597847.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_06/sc4_6.jpg.9728e14d07d7d28d56c07b9df5717256.jpg
+assets:
+  - assetId: rj-simas-sc4-modern-camera
+    withChecksum:
+      - include: /SC4-ModernCamera.dll
+        sha256: edfe2ed59e09241fe24f62164e6fc65fe89da1b05ab57c3bfce390bf28286ba5
+      - include: /SC4-ModernCamera.dat
+        sha256: 962730677c3395c31b0e1215b740ed08c5072e2e927061be9e8de4c02d3f388f
+
+---
+assetId: rj-simas-sc4-modern-camera
+version: "2.0.0"
+lastModified: "2026-11-10T06:17:54Z"
+url: https://github.com/UncleUncleRj/SC4-ModernCamera/releases/download/v2.0.0/SC4-ModernCamera_2_0_0.zip
+nonPersistentUrl: https://community.simtropolis.com/files/file/37462-sc4-modern-camera/?do=download

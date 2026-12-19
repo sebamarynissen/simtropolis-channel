@@ -1,0 +1,33 @@
+group: koumus-corporation
+name: soltrappan-roda-paviljong
+version: "1.0.1"
+subfolder: 700-transit
+info:
+  summary: Soltrappan + Röda Paviljong
+  description: |-
+    A brend new building intended to connect the elevated, dead and dangerous Malmskillnadsgatan to the more lively Sergels torg area via the exposed stairs and escalators heading towards there.
+
+    The real life angle of Malmskillnadsgatan is close to FAR3, but since there are no FAR3 7.5m viaduct pieces, it looks awkward and there is much compromise. For this reason i made a straight version also, but they are for an extremely specific location.
+
+    Both versions work as subway stations with a capacity of 26000(FAR3) and 24000
+
+    22 mostly $ jobs to account for the restaurant and kiosk in the red building.
+
+    Required :
+
+    [https://community.simtropolis.com/files/file/34674-sergelstaden-props?do=embed](https://community.simtropolis.com/files/file/34674-sergelstaden-props?do=embed)
+  author: koumus corporation
+  website: https://community.simtropolis.com/files/file/34672-soltrappan-r%C3%B6da-paviljong/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2021_09/61301f17b2135_paviljongs.jpg.cb306f839151a74e2bee88add1a87f32.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_09/61301f3ca3167_paviljongstr8.jpg.34462b1c3b12e0b12aabaceb3489d42f.jpg
+dependencies:
+  - koumus-corporation:sergelstaden-props
+assets:
+  - assetId: koumus-corporation-soltrappan-roda-paviljong
+
+---
+assetId: koumus-corporation-soltrappan-roda-paviljong
+version: "1.0.1"
+lastModified: "2021-09-02T17:25:27Z"
+url: https://community.simtropolis.com/files/file/34672-soltrappan-r%C3%B6da-paviljong/?do=download

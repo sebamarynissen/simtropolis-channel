@@ -1,0 +1,54 @@
+group: ids2
+name: orion-building
+version: "1.0.0"
+subfolder: 300-commercial
+info:
+  summary: Orion Building
+  description: |-
+    Located at 55 Quai de Grenelle in the middle of Paris's Beaugrenelle district, this modestly sized, early 70s office building sits in the shadow of its much larger neighbor, Tour Totem. What it lacks in size, it more than makes up for in flair, with a distinctive rounded metallic facade designed by Jean-Claude Jallat, Michel Proux, and Jean Prouvé.
+
+    Three models are included: an orthogonal version, a diagonal version, and a FAR version. The orthogonal version comes in growable and ploppable variants that sit on 3x3 lots, while the diagonal and FAR versions sit on ploppable 1x1 overhanging lots. All versions have different IIDs, so they can be used at the same time, and all versions provide 214 CO$$$ jobs.
+
+    Both Darknite and Maxisnite versions are provided for all models. Only one may be used at a time. The Darknite version requires [SimFox's Day and Nite Modd](https://community.simtropolis.com/files/file/23089-simfox-day-and-nite-modd/).
+
+    **Dependencies (for the orthogonal lots only)**:
+
+    [BSC Common Dependencies Pack](https://www.sc4evermore.com/index.php/downloads/download/22-dependencies/3-sc4d-lex-legacy-bsc-common-dependencies-pack) (specifically BSC MEGA Props - CP Vol01, BSC MEGA Props - CP Vol02, and BSC TexturePack Cycledogg V01)
+
+    The diagonal and FAR versions have no dependencies.
+
+    Enjoy!
+  author: IDS2
+  website: https://community.simtropolis.com/files/file/37733-orion-building/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2026_11/day1.jpg.41298aa803bd1baa292f8ac0d51bd6b1.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_11/day2.jpg.4c2602d47a358e99f5a4200ead7b626b.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_11/day3.jpg.ccf140f4a49f43757b37ae3eb08563ee.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_11/night1.jpg.d6f4f2016ac7c17481696e9fe69e8f8a.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_11/night2.jpg.4226268cc4392a09f20d2f9455b1bb75.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_11/night3.jpg.06f1f6e6c56dabaf8e21bc155ec86eb3.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_11/ico.jpg.fdb441391b6f2348f75676d48512cc54.jpg
+dependencies:
+  - bsc:mega-props-cp-vol01
+  - bsc:mega-props-cp-vol02
+  - bsc:texturepack-cycledogg-vol01
+variants:
+  - variant: { nightmode: standard }
+    assets:
+      - assetId: ids2-orion-building-maxisnite
+  - variant: { nightmode: dark }
+    dependencies: [ "simfox:day-and-nite-mod" ]
+    assets:
+      - assetId: ids2-orion-building-darknite
+
+---
+assetId: ids2-orion-building-darknite
+version: "1.0.0"
+lastModified: "2026-11-20T23:46:43Z"
+url: https://community.simtropolis.com/files/file/37733-orion-building/?do=download&r=224472
+
+---
+assetId: ids2-orion-building-maxisnite
+version: "1.0.0"
+lastModified: "2026-11-20T23:46:43Z"
+url: https://community.simtropolis.com/files/file/37733-orion-building/?do=download&r=224473

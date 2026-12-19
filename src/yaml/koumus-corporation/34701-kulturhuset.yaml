@@ -1,0 +1,57 @@
+group: koumus-corporation
+name: kulturhuset
+version: "1.0.1"
+subfolder: 620-education
+info:
+  summary: Kulturhuset
+  description: |-
+    So finally it is done.
+
+    A polarizing yet still popular building, which served as temporary parliament in the early 80s when the Riksdag building was being renovated. This large complex is home to Stockholm city theater and countless other art and entertainment spaces.
+
+    This is meant to be an alternative to the 'Modern Art Center', so i copied its distinctive properties and scaled some of them up , namely :
+
+    R$$ and R$$$ demand cap thing : 6000
+
+    Jobs ( to compensate for the retail and office space in the large stage building ) : $ 1458, $$ 371, $$$ 173
+
+    Landmark effect : 70 over 26 tiles
+
+    Park effect : 50 over 22 tiles
+
+    Visitor capacity : 70900
+
+    School EQ boost : 50
+
+    The other stats should be reasonable as i saved this as a museum in PIMX at first.
+
+    The correct assembly of the building is a bit complicated, the last picture shows how. The Lot itself is 5x6 tiles big and for the overhang there is a filler in the 'buildingplop' menu under 'Sergelstan Kulturhuset' , the empty middle tiles should be filled with ped malls as in real life. If you dont prepare the ground before plopping as in last pic, you lose 2 floors from the back, the sloped entrance and get ugly shadows.
+
+    Included is a 1x2 viaduct access and adjacent mall entrance lot that completes the western end of Kulturhuset, it functions as a bus station and has around 60 jobs to account for the cafe under the viaduct and the shops in the passage towards the adjacent mall.
+
+    Required:
+
+    updated along with this upload
+
+    [https://community.simtropolis.com/files/file/34674-sergelstaden-props?do=embed](https://community.simtropolis.com/files/file/34674-sergelstaden-props?do=embed)
+    [https://community.simtropolis.com/files/file/21118-simcity-4-extra-cheats-plugin?do=embed](https://community.simtropolis.com/files/file/21118-simcity-4-extra-cheats-plugin?do=embed)
+    [https://community.simtropolis.com/files/file/26793-network-addon-mod-nam-cross-platform?do=embed](https://community.simtropolis.com/files/file/26793-network-addon-mod-nam-cross-platform?do=embed)
+  author: koumus corporation
+  website: https://community.simtropolis.com/files/file/34701-kulturhuset/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2021_10/615a98b1828cb_Untitled-2021-10-04T085637_475.jpg.59adca184eb3638dfd2ba5b7b0d521b9.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_10/615a98e2005e4_Untitled-2021-10-04T085905_469.jpg.77c7330f31c0c47de1568cd72725e7e2.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_10/615a98f958e71_sideslope.jpg.b87d82b557507c65fedb484f6e5b8494.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_10/side.jpg.702c57e733d7b0b5b1db8ca103dc53fa.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_10/615a991881cc6_Untitled-2021-10-04T090004_554.jpg.97f4490ae3bdc27441b6d3113c5794a3.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2021_10/assembly.jpg.4656112adb2dfb3296fb1a52849d502b.jpg
+dependencies:
+  - koumus-corporation:sergelstaden-props
+assets:
+  - assetId: koumus-corporation-kulturhuset
+
+---
+assetId: koumus-corporation-kulturhuset
+version: "1.0.1"
+lastModified: "2021-10-04T12:23:09Z"
+url: https://community.simtropolis.com/files/file/34701-kulturhuset/?do=download

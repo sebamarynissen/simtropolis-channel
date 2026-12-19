@@ -1,0 +1,61 @@
+group: ids2
+name: generic-office-pack-2
+version: "1.0.1"
+subfolder: 300-commercial
+info:
+  summary: "Generic Office Pack #2"
+  description: |-
+    13 years ago, I uploaded [Generic Office Pack #1](https://community.simtropolis.com/files/file/28842-generic-office-pack-1/), which was initially supposed to contain five buildings. I only wound up including two of them, although [@gutterclub](https://community.simtropolis.com/profile/231074-gutterclub/) did kindly finish off [a third](https://community.simtropolis.com/files/file/36898-heather-park-road-ids2/) recently. I never really expected there to be a part two, but here we are.
+
+    This pack contains 15 models; an orthogonal, diagonal, and FAR version of 5 different buildings. All versions have different IIDs, so they can be used at the same time. The orthogonal versions are available in both growable and ploppable varieties, all sit on either 5x6 or 6x6 lots, and provide between 174 and 466 CO$$ jobs. The diagonal and FAR versions are available in overhanging ploppable 1x1 lots, which provide the same number of jobs. I have also included prop exemplars for all models for your convenience.
+
+    Both Darknite and Maxisnite versions are provided for all models. Only one may be used at a time. The Darknite version requires [SimFox's Day and Nite Modd](https://community.simtropolis.com/files/file/23089-simfox-day-and-nite-modd/).
+
+    **Dependencies (for the orthogonal lots only)**:
+
+    [SuperSHK MEGA Parking Textures](https://community.simtropolis.com/files/file/31006-supershk-mega-parking-textures/)
+
+    [SHK Parking Pack](https://community.simtropolis.com/files/file/27563-shk-parking-pack/)
+
+    [BSC Common Dependencies Pack](https://www.sc4evermore.com/index.php/downloads/download/22-dependencies/3-sc4d-lex-legacy-bsc-common-dependencies-pack) (specifically BSC MEGA Props - CP Vol01, BSC MEGA Props - CP Vol02, and BSC Textures Vol02)
+
+    The diagonal and FAR versions have no dependencies.
+
+    I initially learned how to BAT so I could make generic buildings like this. I like this particular group because they all fall just short of being boring.
+
+    Enjoy!
+  author: IDS2
+  website: https://community.simtropolis.com/files/file/37480-generic-office-pack-2/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2026_07/icon.jpg.92aafa799a06ed94735abac1cd3aac2c.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_07/day1a.jpg.1db29aeb6c666de87ecf2dc01b78c72a.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_07/day2a.jpg.c208163e765960ff385c1fc33bb29986.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_07/night1a.jpg.ad50b365317850aa81dbbf25e0bb34fa.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_07/night2a.jpg.eaf290e49a28d4ba16c887c5e5f9c788.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_07/day3a.jpg.13378a2871517da814d18d63faafa71d.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_07/day4a.jpg.f881e3fb88f924b605e7f937f0b9e1e2.jpg
+dependencies:
+  - bsc:mega-props-cp-vol01
+  - bsc:mega-props-cp-vol02
+  - shk:parking-pack
+  - supershk:mega-parking-textures
+variants:
+  - variant: { nightmode: standard }
+    assets:
+      - assetId: ids2-generic-office-pack-2-maxisnite
+  - variant: { nightmode: dark }
+    dependencies: [ "simfox:day-and-nite-mod" ]
+    assets:
+      - assetId: ids2-generic-office-pack-2-darknite
+
+---
+assetId: ids2-generic-office-pack-2-darknite
+version: "1.0.1"
+lastModified: "2026-11-15T23:32:49Z"
+url: https://community.simtropolis.com/files/file/37480-generic-office-pack-2/?do=download&r=224412
+
+---
+assetId: ids2-generic-office-pack-2-maxisnite
+version: "1.0.1"
+lastModified: "2026-11-15T23:32:49Z"
+url: https://community.simtropolis.com/files/file/37480-generic-office-pack-2/?do=download&r=224413

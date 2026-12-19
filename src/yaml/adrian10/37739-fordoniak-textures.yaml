@@ -1,0 +1,29 @@
+group: fordoniak
+name: textures
+version: "2.0.0"
+subfolder: 100-props-textures
+info:
+  summary: Fordoniak Textures
+  description: |-
+    This is a small texture pack, that consists of several small DATs with texture files created by Fordoniak.
+
+    Originally, sadly, Fordoniak used (and reused multiple times) the old SC4Tool's reserved dummy test range (like many others, instead of requesting and using a dedicated personal range), which can cause conflicts and unwanted overrides. This upload contains a reworked texture set with new set of IDs. This is part of the SimCity Polska restoration and subsequent content updates and uploads will aim to address underlying errors that this change may have caused.
+
+    More information can be found in the included readme file with the exact IDs.
+
+    All these textures have been re-IID'd due to original using the dummy SC4Tool test range. The new IDs were provided from Tyberius06's texture range.
+
+    **CREDIT**:  
+    Original Textures: Fordoniak
+  author: adrian10 (aka Fordoniak)
+  website: https://community.simtropolis.com/files/file/37739-scp-fordoniak-textures-v2/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2026_11/6b08d3d0667e9_SCP-FordoniakTexturesV2.jpg.fe6feb2e6ac4473fbcbd6b235f5ad9af.jpg
+assets:
+  - assetId: adrian10-scp-fordoniak-textures
+
+---
+assetId: adrian10-scp-fordoniak-textures
+version: "2.0.0"
+lastModified: "2026-11-27T00:54:36Z"
+url: https://community.simtropolis.com/files/file/37739-scp-fordoniak-textures-v2/?do=download&r=224572

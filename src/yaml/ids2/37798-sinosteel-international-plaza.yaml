@@ -1,0 +1,49 @@
+group: ids2
+name: sinosteel-international-plaza
+version: "1.0.0"
+subfolder: 300-commercial
+info:
+  summary: SinoSteel International Plaza
+  description: |-
+    Designed by Beijing-based architecture firm MAD, this tower was part of a design for a larger complex in Tianjin, China. It was initially slated for completion in 2012, but the project never came to fruition. Simfox started modeling this building nearly 20 years ago, but like the real building, it never saw the light of day. More on the building and its unique hexagonal façade [here](https://www.dezeen.com/2008/07/30/sinosteel-international-plaza-by-mad/).
+
+    Inside of the lobby is Isamu Noguchi's sculpture *Octetra*. I liked it enough on its own to render it out as a separate prop in orthogonal, diagonal, and FA orientations. The plaza itself is a separate model from the tower so that you may delete it and create your own lot if you wish.
+
+    Two ploppable lots are included: a 4x4 CO$$$ orthogonal version, and an overhanging 1x1 CO$$$ diagonal version. The plaza model is slightly elevated off of the ground so that you may hide pedestrian mall pieces underneath to give the building access.
+
+    Two growable lots are included (orthogonal only): a stage 8 CO$$$ version for non-CAM users, and a stage 15 CO$$$ version for CAM users. Both lots have different IIDs, so they may coexist without conflict.
+
+    There are Darknite and Maxisnite versions to choose from. Only one may be used at a time, and the Darknite version requires [SimFox's Day and Nite Modd](https://community.simtropolis.com/files/file/23089-simfox-day-and-nite-modd/).
+
+    **Dependencies: None**
+
+    Special thanks to [@gutterclub](https://community.simtropolis.com/profile/231074-gutterclub/) for archiving an old preview render that served as the starting point and [@Girafe](https://community.simtropolis.com/profile/319793-girafe/) for all of the help with refining the night scene (which ultimately improved render times enough to make a diagonal version feasible).
+
+    Enjoy!
+  author: IDS2
+  website: https://community.simtropolis.com/files/file/37798-sinosteel-international-plaza/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2026_12/dicon2.jpg.622baba5ad0ee220930250476626e63e.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_12/promo.jpg.9aa890f0839e6822935f6b5278d155fe.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_12/comp1a.jpg.8acbcf4b21e0c5c88780beb75b45164e.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_12/comp2a.jpg.db18ad99400c34f2ec25a00dd26be877.jpg
+variants:
+  - variant: { nightmode: standard }
+    assets:
+      - assetId: ids2-sinosteel-international-plaza-maxisnite
+  - variant: { nightmode: dark }
+    dependencies: [ "simfox:day-and-nite-mod" ]
+    assets:
+      - assetId: ids2-sinosteel-international-plaza-darknite
+
+---
+assetId: ids2-sinosteel-international-plaza-darknite
+version: "1.0.0"
+lastModified: "2026-12-19T00:49:13Z"
+url: https://community.simtropolis.com/files/file/37798-sinosteel-international-plaza/?do=download&r=225478
+
+---
+assetId: ids2-sinosteel-international-plaza-maxisnite
+version: "1.0.0"
+lastModified: "2026-12-19T00:49:13Z"
+url: https://community.simtropolis.com/files/file/37798-sinosteel-international-plaza/?do=download&r=225479

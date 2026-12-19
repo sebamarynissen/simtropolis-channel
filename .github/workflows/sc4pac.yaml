@@ -1,0 +1,31 @@
+name: sc4pac CI
+
+on:
+  push:
+    branches: [ "main", "action" ]
+  pull_request:
+    branches: [ "main" ]
+  # Allows manually rebuilding (and hence redeploying) the channel from main.
+  workflow_dispatch:
+
+# permissions:
+#   contents: read
+
+jobs:
+  channel:
+    uses: memo33/sc4pac-actions/.github/workflows/sc4pac-channel.yaml@v2
+    with:
+      path: src/yaml
+      channel-label: ${{ vars.CHANNEL_LABEL }}
+      deploy-repository: Simtropolis-Community/simtropolis-channel
+      channel-artifact-name: channel-artifact.zip
+      skip-build-website: true
+      # Identifying changes requires `github.event.before`, which only exists
+      # on push. Dispatched runs only rebuild main, whose PRs were already
+      # tested, so skip the tests there.
+      skip-test: ${{ github.event_name == 'workflow_dispatch' }}
+      skip-url-check: ${{ github.event_name == 'workflow_dispatch' }}
+      skip-deploy: true
+    permissions:
+      pages: write                   # to deploy to GitHub Pages
+      id-token: write                # to verify the deployment originates from an appropriate source

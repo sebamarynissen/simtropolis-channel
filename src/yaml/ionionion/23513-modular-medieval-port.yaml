@@ -1,0 +1,41 @@
+group: ionionion
+name: modular-medieval-port
+version: "1.0"
+subfolder: 700-transit
+info:
+  summary: Modular Medieval Port
+  description: |-
+    A non-functional modular medieval prort
+
+    MP 1x2 dock and cargo, - water land dock with cargo 24h
+
+    MP 1x1 workers , - land lot
+
+    MP 1x1 dock and cargo, - Water dock with day cargo
+
+    MP 1x1 workers, - land lot
+
+    MP 1x1 dock and crane, - Water dock
+
+    MP 1x1 barn, - land lot
+
+    MP 1x2 dock, - water land dock no cargo
+
+    MP 1x1 magazine, - land lot
+
+    MP 1x1 cargo, - slope friendly land lot with cargo
+  author: ionionion
+  website: https://community.simtropolis.com/files/file/23513-modular-medieval-port/
+  images:
+    - https://www.simtropolis.com/objects/screens/0017/94356838eff9da2e235eefcd2c24dd7c-Medieval%20Port.jpg
+dependencies:
+  - peg:cdk3-sp-seaport-super-pak
+  - peg:cdk3-super-pak
+assets:
+  - assetId: ionionion-modular-medieval-port
+
+---
+assetId: ionionion-modular-medieval-port
+version: "1.0"
+lastModified: "2010-03-13T14:50:41Z"
+url: https://community.simtropolis.com/files/file/23513-modular-medieval-port/?do=download
