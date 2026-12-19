@@ -73,10 +73,10 @@ if (packages.length > 0) {
 // because someone else has uploaded a package, then we don't want `LAST_RUN` to 
 // be upaded already without the PRs being created! PRs won't ever be created as 
 // double PRs, they just get updated, so it's safe to "override" ourselves, as 
-// long as we didn't update LAST_RUN yet.
+// long as we didn't update LAST_RUN yet. Note that this requires the token to
+// have the "Variables: write" permission.
 const timestamp = core.getInput('timestamp');
 if (timestamp) {
-	const octokit = github.getOctokit(process.env.LAST_RUN_TOKEN);
 	await octokit.request('PATCH /repos/{owner}/{repo}/actions/variables/{name}', {
 		...context.repo,
 		name: 'LAST_RUN',
