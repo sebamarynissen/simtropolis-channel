@@ -5,8 +5,7 @@ on:
     branches: [ "main", "action" ]
   pull_request:
     branches: [ "main" ]
-  # Dispatched by the "Add packages from Simtropolis" workflow, because the
-  # merges it performs with the GITHUB_TOKEN don't trigger `push`.
+  # Allows manually rebuilding (and hence redeploying) the channel from main.
   workflow_dispatch:
 
 # permissions:
@@ -18,7 +17,7 @@ jobs:
     with:
       path: src/yaml
       channel-label: ${{ vars.CHANNEL_LABEL }}
-      deploy-repository: sebamarynissen/simtropolis-channel
+      deploy-repository: Simtropolis-Community/simtropolis-channel
       channel-artifact-name: channel-artifact.zip
       skip-build-website: true
       # Identifying changes requires `github.event.before`, which only exists

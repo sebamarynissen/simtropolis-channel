@@ -16,9 +16,14 @@ on:
 jobs:
   add-packages:
     runs-on: ubuntu-latest
-    permissions: write-all
-    # Allow only one concurrent deployment, skipping runs queued between the run 
-    # in-progress and latest queued. However, do NOT cancel in-progress runs as 
+    # All writes (pushing branches, creating & merging PRs) are done with a
+    # GitHub App token instead of the GITHUB_TOKEN. Events caused by the
+    # GITHUB_TOKEN don't trigger other workflows, which means the PR checks,
+    # "sc4pac CI" on main and "Deploy channel" would never run.
+    permissions:
+      contents: read
+    # Allow only one concurrent deployment, skipping runs queued between the run
+    # in-progress and latest queued. However, do NOT cancel in-progress runs as
     # we want to allow these production deployments to complete.
     concurrency:
       group: ${{ github.ref }}
@@ -29,14 +34,26 @@ jobs:
       STEX_API_KEY: ${{ secrets.STEX_API_KEY }}
       GITHUB_OWNER: ${{ github.repository_owner }}
       GITHUB_REPO: ${{ github.event.repository.name }}
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       LAST_RUN_TOKEN: ${{ secrets.LAST_RUN_TOKEN }}
     steps:
+      - name: Generate GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.BOT_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_PRIVATE_KEY }}
+      # Checking out with the app token makes `git push` use it as well.
       - uses: actions/checkout@v4
+        with:
+          token: ${{ steps.app-token.outputs.token }}
       - name: Setup Git
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
         run: |
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git config --global user.name "github-actions[bot]"
+          user_id=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
+          git config --global user.name "${APP_SLUG}[bot]"
+          git config --global user.email "${user_id}+${APP_SLUG}[bot]@users.noreply.github.com"
       - uses: actions/setup-node@v4
         with:
           node-version-file: package.json
@@ -57,6 +74,8 @@ jobs:
         # if: steps.fetch.outputs.has-new-content == 'true'
         id: create-prs
         uses: ./actions/create-prs
+        env:
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
         with:
           channel-url: https://sc4pac.simtropolis.com
           channel-name: Simtropolis channel
@@ -67,21 +86,3 @@ jobs:
         uses: ./actions/send-messages
         with:
           messages: ${{ steps.create-prs.outputs.messages }}
-    outputs:
-      has-new-content: ${{ steps.fetch.outputs.has-new-content }}
-
-  # PRs merged by this workflow use the GITHUB_TOKEN, and pushes made with the
-  # GITHUB_TOKEN don't trigger other workflows. Hence we explicitly dispatch
-  # the "sc4pac CI" workflow on main, which builds the channel artifact. Once
-  # it completes, the "Deploy channel" workflow picks it up via workflow_run.
-  build-channel:
-    needs: add-packages
-    if: ${{ needs.add-packages.outputs.has-new-content == 'true' }}
-    runs-on: ubuntu-latest
-    permissions:
-      actions: write
-    steps:
-      - name: Dispatch sc4pac CI
-        run: gh workflow run sc4pac.yaml --repo "$GITHUB_REPOSITORY" --ref main
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
