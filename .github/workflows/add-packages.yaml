@@ -16,8 +16,10 @@ on:
 jobs:
   add-packages:
     runs-on: ubuntu-latest
-    # All writes (pushing branches, creating & merging PRs) are done with a
-    # GitHub App token instead of the GITHUB_TOKEN. Events caused by the
+    # All writes (pushing branches, creating & merging PRs, updating the
+    # LAST_RUN variable) are done with a GitHub App token instead of the
+    # GITHUB_TOKEN. The App needs Contents, Pull requests and Variables write
+    # permissions. Besides, events caused by the
     # GITHUB_TOKEN don't trigger other workflows, which means the PR checks,
     # "sc4pac CI" on main and "Deploy channel" would never run.
     permissions:
@@ -34,7 +36,6 @@ jobs:
       STEX_API_KEY: ${{ secrets.STEX_API_KEY }}
       GITHUB_OWNER: ${{ github.repository_owner }}
       GITHUB_REPO: ${{ github.event.repository.name }}
-      LAST_RUN_TOKEN: ${{ secrets.LAST_RUN_TOKEN }}
     steps:
       - name: Generate GitHub App token
         id: app-token
